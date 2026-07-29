@@ -1,0 +1,15 @@
+interface:
+  display_name: Clean Code
+  short_description: Safely refactor legacy code behind retained behavior tests
+  default_prompt: 'Refactor this legacy code safely: preserve current behavior, add
+    retained characterization tests before production changes, use the API versioning
+    gate when applicable, and favor clear naming and locality over excessive abstraction.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

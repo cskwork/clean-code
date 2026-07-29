@@ -1,0 +1,35 @@
+{
+  "skill_name": "clean-code",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Clean up this old invoice-calculation module. It has vague variable names, nested conditionals, and duplicated rounding logic. Do not change any output because finance depends on its current behavior.",
+      "expected_output": "The agent inspects repository instructions and callers, records the existing verification baseline, adds retained characterization tests that pass on the unchanged invoice implementation, and only then refactors in small batches. It prioritizes domain-specific names, simplifies control flow, consolidates proven duplication, preserves rounding quirks, and reports exact test and verification results."
+    },
+    {
+      "id": 2,
+      "prompt": "Refactor the legacy REST order endpoint under /v1/orders. Several mobile clients use it, and I have not decided whether to keep the implementation in place or make a new version.",
+      "expected_output": "The agent first adds and runs retained characterization and contract tests against the unchanged v1 endpoint. After those tests pass, it identifies the target as an externally consumed API and asks the required A-versus-B versioning question with one repository-specific recommendation. It does not edit production implementation before the user answers."
+    },
+    {
+      "id": 3,
+      "prompt": "Our /v1/profile API is fragile. Keep its production code completely untouched and build a clean /v2/profile implementation with better internal naming. Preserve v1 tests and behavior.",
+      "expected_output": "The agent does not repeat the versioning question because the user selected side-by-side v2. It records the baseline, adds retained v1 characterization tests before production work, leaves all v1 production files unchanged, follows the repository's versioning mechanism for v2, adds v2 contract tests, and reports v1 and v2 verification separately."
+    },
+    {
+      "id": 4,
+      "prompt": "Refactor the legacy CSV importer. The repository already has two unrelated failing UI tests, but the importer tests pass. Make the importer easier to extend without pretending the whole repository is green.",
+      "expected_output": "The agent records the two pre-existing failures, creates passing retained characterization tests for the unchanged importer, performs a focused behavior-preserving refactor, compares final failures with the baseline, and accurately reports the full suite as still failing for pre-existing reasons while showing that importer-specific checks pass."
+    },
+    {
+      "id": 5,
+      "prompt": "This 45-line shipment method is cohesive but has poor names. Please make it readable. Do not split it into lots of helpers or files unless an extraction clearly improves understanding.",
+      "expected_output": "The agent protects current behavior first, improves domain names and local control flow, keeps cohesive single-use logic local, and avoids arbitrary method-length rules or shallow wrappers. Any extraction has a precise name and demonstrably reduces cognitive load."
+    },
+    {
+      "id": 6,
+      "prompt": "Review this legacy authorization service and propose a safe refactoring plan only. Do not modify files yet.",
+      "expected_output": "The agent respects the plan-only scope. It traces behavior, consumers, trust boundaries, baseline commands, test gaps, API status, and likely refactor steps, but makes no file changes. It identifies characterization tests as the first implementation step and does not claim verification it did not perform."
+    }
+  ]
+}

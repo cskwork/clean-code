@@ -1,0 +1,87 @@
+{
+  "skill_name": "clean-code",
+  "should_trigger": [
+    {
+      "query": "Refactor this legacy payment service without changing behavior.",
+      "reason": "Explicit behavior-preserving legacy refactor."
+    },
+    {
+      "query": "Clean up this old controller and make the names understandable.",
+      "reason": "Readability-focused cleanup of existing code."
+    },
+    {
+      "query": "Reduce the technical debt in this importer so the next format is easier to add.",
+      "reason": "Maintainability and change-cost refactor."
+    },
+    {
+      "query": "Untangle this giant method, but don't over-engineer it.",
+      "reason": "Structural cleanup with an abstraction constraint."
+    },
+    {
+      "query": "Make this code easier to maintain and preserve all current quirks.",
+      "reason": "Characterization-driven behavior preservation."
+    },
+    {
+      "query": "Refactor our v1 API safely; clients must not break.",
+      "reason": "Compatibility-sensitive API refactor."
+    },
+    {
+      "query": "Leave v1 untouched and implement a cleaner v2 endpoint.",
+      "reason": "Side-by-side API refactor strategy is explicit."
+    },
+    {
+      "query": "Improve the class and method names across this legacy module.",
+      "reason": "Intent-revealing naming in an existing module."
+    },
+    {
+      "query": "Remove duplication and simplify the conditionals in this old rules engine.",
+      "reason": "Behavior-preserving code restructuring."
+    },
+    {
+      "query": "Plan a safe refactor for this hard-to-change subsystem.",
+      "reason": "Refactoring analysis and safety planning."
+    }
+  ],
+  "should_not_trigger": [
+    {
+      "query": "Build a new user-registration service from scratch.",
+      "reason": "Greenfield implementation, not legacy refactoring."
+    },
+    {
+      "query": "Find and fix why checkout returns HTTP 500.",
+      "reason": "Primary intent is debugging a behavior defect."
+    },
+    {
+      "query": "Review this pull request for security vulnerabilities.",
+      "reason": "Security review rather than implementation refactoring."
+    },
+    {
+      "query": "Add unit tests to this new module.",
+      "reason": "Test-writing request without a refactoring goal."
+    },
+    {
+      "query": "Format this file with the project formatter.",
+      "reason": "Mechanical formatting only."
+    },
+    {
+      "query": "Explain the Strategy design pattern with an example.",
+      "reason": "Educational request, not a repository refactor."
+    },
+    {
+      "query": "Optimize this SQL query for lower latency.",
+      "reason": "Performance optimization is the primary goal."
+    },
+    {
+      "query": "Change the API response schema and remove the old fields.",
+      "reason": "Intentional breaking behavior change, not behavior preservation."
+    },
+    {
+      "query": "Upgrade all dependencies to their latest versions.",
+      "reason": "Dependency maintenance rather than refactoring."
+    },
+    {
+      "query": "Generate an architecture diagram for this service.",
+      "reason": "Documentation and visualization request."
+    }
+  ]
+}
