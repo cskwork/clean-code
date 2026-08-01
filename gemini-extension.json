@@ -1,6 +1,6 @@
 {
   "name": "clean-code",
   "version": "0.1.0",
-  "description": "Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to clean...",
+  "description": "Refactor legacy code for readability without changing behavior. Use when cleaning up or reducing technical debt.",
   "contextFileName": "GEMINI.md"
 }
