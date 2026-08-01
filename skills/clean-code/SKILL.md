@@ -1,11 +1,8 @@
 ---
 name: clean-code
 description: Refactor legacy code for readability without changing behavior. Use when cleaning up or reducing technical debt.
-license: MIT
-compatibility: Requires repository access and the ability to run the project's tests and relevant verification commands.
-metadata:
-  version: "1.0.0"
 ---
+
 
 # Clean Code
 

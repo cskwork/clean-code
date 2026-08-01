@@ -1,11 +1,8 @@
 ---
 name: clean-code
-description: Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to clean up, simplify, rename, untangle, restructure, reduce technical debt, or make existing code easier to change. First retain passing characterization tests for the unchanged legacy behavior; for an API, then ask whether to preserve v1 in place or leave v1 untouched and build a side-by-side v2; only then implement small verified refactors.
-license: MIT
-compatibility: Requires repository access and the ability to run the project's tests and relevant verification commands.
-metadata:
-  version: "1.0.0"
+description: Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to...
 ---
+
 
 # Clean Code
 
