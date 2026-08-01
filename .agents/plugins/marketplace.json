@@ -1,0 +1,21 @@
+{
+  "name": "clean-code",
+  "interface": {
+    "displayName": "Clean Code"
+  },
+  "plugins": [
+    {
+      "name": "clean-code",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/cskwork/clean-code.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
