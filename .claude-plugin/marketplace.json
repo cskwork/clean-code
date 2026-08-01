@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "clean-code",
+  "description": "Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to clean u",
+  "owner": {
+    "name": "cskwork"
+  },
+  "plugins": [
+    {
+      "name": "clean-code",
+      "description": "Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to clean u",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
