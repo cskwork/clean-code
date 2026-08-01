@@ -1,4 +1,4 @@
 # clean-code
 
-@./SKILL.md
+@./skills/clean-code/SKILL.md
 

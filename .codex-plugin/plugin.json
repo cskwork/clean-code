@@ -15,7 +15,7 @@
     "claude-code",
     "codex"
   ],
-  "skills": "./",
+  "skills": "./skills/",
   "interface": {
     "displayName": "Clean Code",
     "shortDescription": "Safely refactor legacy code for readability and maintainability without changing",
