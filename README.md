@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="120" alt="logo" /></p>
+
 # clean-code
 
 A repository-aware agent skill for refactoring legacy code without casually changing its behavior.
