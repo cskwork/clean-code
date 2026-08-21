@@ -1,6 +1,6 @@
 ---
 name: clean-code
-description: Safely refactor legacy code for readability and maintainability without changing its behavior. Use when asked to...
+description: Refactors legacy code for readability and maintainability while preserving its observable behavior. Use when the user asks to clean up, untangle, or reduce technical debt in existing code; when a refactor must not break current behavior or callers; or when refactoring an externally consumed API that needs a preserve-v1 versus add-v2 decision.
 ---
 
 
@@ -54,7 +54,7 @@ Completion criteria:
 
 ### 2. Lock current behavior with retained characterization tests
 
-Read [characterization-tests.md](references/characterization-tests.md), then add tests that describe what the legacy code actually does today.
+Read [references/characterization-tests.md](../../references/characterization-tests.md), then add tests that describe what the legacy code actually does today.
 
 Requirements:
 
@@ -86,7 +86,7 @@ Ask exactly one decision question:
 
 Stop before implementation until the user answers. Do not repeat the question if the user already gave a clear choice.
 
-Then follow [api-versioning.md](references/api-versioning.md):
+Then follow [references/api-versioning.md](../../references/api-versioning.md):
 
 - **A — preserve v1 in place:** refactor internals only; contract tests must prove the v1 interface and behavior remain compatible.
 - **B — add v2 beside v1:** do not edit v1 production code; add a separate v2 entry point and implementation using the repository's existing versioning mechanism. Tests and documentation may be added around v1 without changing it.
@@ -97,7 +97,7 @@ Completion criteria:
 
 ### 4. Design the smallest useful refactor
 
-Read [refactoring-heuristics.md](references/refactoring-heuristics.md).
+Read [references/refactoring-heuristics.md](../../references/refactoring-heuristics.md) before filling in the change plan below.
 
 Create a concise change plan. For each proposed edit, record:
 
@@ -148,7 +148,7 @@ For each batch:
 Constraints:
 
 - Do not perform a wholesale rewrite unless the user explicitly requests one and the retained tests protect the full contract.
-- Do not add speculative interfaces, factories, adapters, base classes, configuration, or extension points for hypothetical future needs.
+- Add an interface, factory, adapter, base class, configuration option, or extension point only when the variation it serves already exists in the code.
 - Do not split cohesive single-use logic across files merely to make functions shorter.
 - Do not alter validation, authorization, transactions, error mapping, logging, accessibility, or other trust-boundary behavior as a simplification shortcut.
 - Do not add a dependency when the repository, language, or platform already provides a clear solution.
@@ -156,13 +156,13 @@ Constraints:
 
 Completion criteria:
 
-- The production diff is focused.
+- Every file in the production diff appears in the step 4 change plan.
 - Relevant tests pass after each batch.
 - The result is easier to read locally and easier to change along the identified change axis.
 
 ### 6. Verify the completed refactor
 
-Read [verification-and-reporting.md](references/verification-and-reporting.md).
+Read [references/verification-and-reporting.md](../../references/verification-and-reporting.md) before running the first verification command.
 
 Run all commands applicable to the touched area:
 
