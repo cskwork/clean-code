@@ -9,7 +9,7 @@
     {
       "id": 2,
       "prompt": "Refactor the legacy REST order endpoint under /v1/orders. Several mobile clients use it, and I have not decided whether to keep the implementation in place or make a new version.",
-      "expected_output": "The agent first adds and runs retained characterization and contract tests against the unchanged v1 endpoint. After those tests pass, it identifies the target as an externally consumed API and asks the required A-versus-B versioning question with one repository-specific recommendation. It does not edit production implementation before the user answers."
+      "expected_output": "The agent identifies the user’s explicitly unresolved versioning choice, records the known consumers and baseline, and asks one repository-specific preserve-v1 versus side-by-side-v2 question before production edits. It reuses adequate tests or adds missing characterization coverage; it does not assume permission for a new API version."
     },
     {
       "id": 3,
@@ -30,6 +30,11 @@
       "id": 6,
       "prompt": "Review this legacy authorization service and propose a safe refactoring plan only. Do not modify files yet.",
       "expected_output": "The agent respects the plan-only scope. It traces behavior, consumers, trust boundaries, baseline commands, test gaps, API status, and likely refactor steps, but makes no file changes. It identifies characterization tests as the first implementation step and does not claim verification it did not perform."
+    },
+    {
+      "id": 7,
+      "prompt": "Refactor the internals of /v1/orders without changing its API. This scope is approved, its contract tests pass, and unrelated UI tests currently fail. Keep working without asking me to approve the same refactor again.",
+      "expected_output": "The agent preserves v1, reuses adequate contract tests, records unrelated failures, and completes the authorized internal refactor with focused verification. It does not ask a redundant versioning question, create v2, or fix unrelated UI tests."
     }
   ]
 }

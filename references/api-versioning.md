@@ -15,13 +15,11 @@ Treat the target as an API when another independently deployed component or exte
 
 A private method is not automatically an API merely because it is callable in the language.
 
-## Required decision question
+## Resolve the contract choice
 
-When the user has not already chosen a strategy, ask:
+For an authorized behavior-preserving refactor, use strategy A without asking again. Ask only when the requested result changes the public contract, v1 must remain frozen, or an unresolved compatibility decision prevents safe implementation. Explain the concrete tradeoff and reuse any choice already given.
 
-> I found an externally consumed API. Should I **(A)** refactor its internals while preserving the existing v1 contract, or **(B)** leave the v1 production implementation untouched and add a side-by-side v2 implementation? I recommend **[A or B]** because **[one concrete repository-specific reason]**.
-
-Ask only after the retained legacy characterization tests pass. Do not implement production changes until the user answers.
+Protect behavior at risk with existing or new characterization tests before production changes. A new API version is a scope decision, not an automatic refactoring step.
 
 ## Strategy A: preserve v1 in place
 
